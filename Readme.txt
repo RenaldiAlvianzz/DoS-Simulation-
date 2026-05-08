@@ -1,0 +1,1 @@
+Yehehehheheh jangan dipakai untuk sesuatu ilegal
